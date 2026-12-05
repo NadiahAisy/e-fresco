@@ -10,6 +10,17 @@ The per-seed results, raw run traces, and power logs are archived on Zenodo: **[
 - `pip install -r requirements.txt`
 - The UCI HAR dataset, downloaded with `python unduh_ucihar.py` into `data/UCI HAR Dataset/`
 
+The SHA-256 hashes of the dataset files used in the paper are listed below. A fresh download from the UCI repository on 5 December 2026 gave identical files.
+
+| File | SHA-256 |
+|---|---|
+| `train/X_train.txt` | `9c1246099c8d5463779eec5a3845cc3898df9d8c715441ab2a1232d4421fc42f` |
+| `train/y_train.txt` | `415b3357e2e2d5e70a45c781947c6bdd80e0410a579d862eedcd6bbce3c694ef` |
+| `train/subject_train.txt` | `66e1e2fbe9b396fa5155f531dc3348c803f503be663e2318772d49947db9153a` |
+| `test/X_test.txt` | `99035209add50d17650e847d8a4658d784a5707466ebb7c2deb97c28e5250a78` |
+| `test/y_test.txt` | `2a94cb53ca46b956c1b2aebd4a09a72badd8a8e9ea9cdfe9f31b3306a08666bb` |
+| `test/subject_test.txt` | `63b8c577f4a85431c06bd87f6384608c90a9f72f05c7956dd21255dc63515c07` |
+
 ## Where each result in the paper comes from
 
 | Paper item | Script(s) | Output |
@@ -32,6 +43,14 @@ The per-seed results, raw run traces, and power logs are archived on Zenodo: **[
 | Original configuration V = 3, Section 5.2 | `konfirmasi.py` with `fresco_config.json` | `konfirmasi.json` |
 
 The usage of each script is described in its docstring. Results are written next to the scripts; raw runs are written to `*_raw/` folders.
+
+## Reproducing the analyses without re-running the simulations
+
+The analysis scripts read the recorded runs. To use them, download the archive from Zenodo and place its `*.json` files and `*_raw/` folders in the repository folder. For example, `python akurasi_rinci.py` then reads `konfirmasi_val.json`, `konfirmasi_val_raw/`, `konfirmasi_r22.json` and `konfirmasi_r22_raw/`, and writes `akurasi_rinci.json` (Table 10).
+
+As a check, this repository was run in a clean folder with a freshly downloaded dataset. `akurasi_rinci.py` produced a file identical to the one used for the paper (SHA-256 prefix `8994f6c8eacf0e21`).
+
+Several scripts refuse to run when tracked files have uncommitted changes, when their output file already exists, or when a configuration file does not match its recorded hash. This protects the recorded results from being overwritten.
 
 ## Shared modules
 
