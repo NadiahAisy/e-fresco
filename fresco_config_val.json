@@ -1,0 +1,16 @@
+{
+ "V": 0.3,
+ "gamma": 0.0,
+ "n_min": 1,
+ "variant": "V1",
+ "e_bar": 0.01842012157536325,
+ "a_bar": 2.9566262541806023,
+ "rho": 0.95,
+ "delta": 0.01,
+ "rule_9_14_gamma0": true,
+ "spec": "9.34",
+ "tune_source": "tune_dev_val.json",
+ "tune_dev_sha256": "9c19e4b0c016cf3e7514eec10b25774102ee939efd59ce1c90e7a19325a21b7d",
+ "tune_git_head": "0e02e6a220a2523b5c67ffd9ec0c349ccebf9bd7",
+ "chosen_index": 16
+}
