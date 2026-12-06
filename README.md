@@ -2,7 +2,7 @@
 
 Code for the paper *"Energy-Budgeted and Freshness-Aware Client Selection in Federated Learning for Activity Recognition with Variable Device Availability"* (International Journal of Intelligent Engineering and Systems, under review).
 
-The per-seed results, raw run traces, and power logs are archived on Zenodo: **[Zenodo DOI]**.
+The per-seed results, raw run traces, and power logs are archived on Zenodo: https://doi.org/10.5281/zenodo.24863378.
 
 ## Requirements
 
