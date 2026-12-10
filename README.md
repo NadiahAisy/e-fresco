@@ -75,6 +75,10 @@ Several scripts reuse functions from base modules, so files with and without the
 - Reported results: seeds 2000–2029
 - Real-device pilot: seeds 43–45; real-device runs: seeds 2000–2004
 
+## Notes on the code
+
+Comments and docstrings are mostly in Indonesian. Labels such as `SPEC 9.33` refer to sections of the authors' internal design document, which is not part of this release. Labels such as `R1.7` or `R2.4` refer to the reviewer comments answered during revision. Some analyses are labelled `PASCA-HASIL` (post hoc, descriptive).
+
 ## Use of generative AI
 
 The code was written with the assistance of Claude (Anthropic) and was reviewed, run and verified by the authors.
